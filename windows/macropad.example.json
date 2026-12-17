@@ -1,0 +1,9 @@
+{
+    "fingers": {
+        "0": { "type": "command", "value": "dev-env.bat", "enabled": true },
+        "1": { "type": "command", "value": "lock-and-mute.bat", "enabled": true },
+        "2": { "type": "command", "value": "panic-wipe.bat", "enabled": true },
+        "3": { "type": "keys", "value": "ctrl+alt+t", "enabled": false },
+        "4": { "type": "click", "value": "left", "enabled": false }
+    }
+}

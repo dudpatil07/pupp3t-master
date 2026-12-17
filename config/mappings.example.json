@@ -1,0 +1,30 @@
+{
+    "probeTimeoutMs": 4000,
+    "fingers": {
+        "right-index-finger": {
+            "type": "command",
+            "value": "code \"$HOME\"",
+            "enabled": true
+        },
+        "right-middle-finger": {
+            "type": "command",
+            "value": "firefox",
+            "enabled": true
+        },
+        "right-ring-finger": {
+            "type": "command",
+            "value": "konsole",
+            "enabled": true
+        },
+        "right-thumb": {
+            "type": "command",
+            "value": "dolphin",
+            "enabled": true
+        },
+        "right-little-finger": {
+            "type": "command",
+            "value": "~/.local/share/fprint-macropad/scripts/close-everything.sh",
+            "enabled": true
+        }
+    }
+}
